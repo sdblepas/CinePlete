@@ -1,5 +1,5 @@
 fastapi==0.165.0
-uvicorn==0.54.0
+uvicorn==0.55.0
 requests==2.34.2
 pyyaml==6.0.4
 apscheduler==3.11.3
